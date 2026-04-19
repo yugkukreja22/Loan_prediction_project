@@ -1,0 +1,84 @@
+Gender,Married,Education,Self_Employed,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Male,Yes,Graduate,No,6000,150,1,Y
+Female,No,Graduate,No,2500,100,1,Y
+Male,Yes,Graduate,Yes,8000,200,1,Y
+Male,No,Not Graduate,No,1500,120,0,N
+Female,Yes,Graduate,No,4000,140,1,Y
+Male,Yes,Graduate,No,7000,180,1,Y
+Male,No,Graduate,Yes,3000,150,0,N
+Female,Yes,Graduate,No,3500,120,1,Y
+Male,Yes,Not Graduate,No,2000,100,0,N
+Male,Yes,Graduate,Yes,9000,250,1,Y
+Female,No,Graduate,No,2200,130,0,N
+Male,Yes,Graduate,No,5000,160,1,Y
+Male,No,Graduate,No,2700,150,0,N
+Female,Yes,Graduate,Yes,4200,140,1,Y
+Male,Yes,Graduate,No,6500,170,1,Y
+Male,No,Not Graduate,Yes,1800,110,0,N
+Female,Yes,Graduate,No,3200,130,1,Y
+Male,Yes,Graduate,No,7800,210,1,Y
+Male,No,Graduate,No,2400,140,0,N
+Female,Yes,Graduate,Yes,3600,120,1,Y
+Male,Yes,Graduate,No,8500,260,1,Y
+Male,No,Graduate,No,2100,120,0,N
+Female,Yes,Graduate,No,3900,150,1,Y
+Male,Yes,Graduate,Yes,9200,280,1,Y
+Male,No,Not Graduate,No,1600,100,0,N
+Female,Yes,Graduate,Yes,4100,135,1,Y
+Male,Yes,Graduate,No,7200,190,1,Y
+Male,No,Graduate,Yes,2800,150,0,N
+Female,Yes,Graduate,No,3300,125,1,Y
+Male,Yes,Graduate,Yes,8700,240,1,Y
+Male,No,Not Graduate,No,1700,110,0,N
+Female,Yes,Graduate,No,3600,140,1,Y
+Male,Yes,Graduate,No,7600,200,1,Y
+Male,No,Graduate,No,2600,130,0,N
+Female,Yes,Graduate,Yes,4400,150,1,Y
+Male,Yes,Graduate,No,8100,230,1,Y
+Male,No,Not Graduate,Yes,1900,120,0,N
+Female,Yes,Graduate,No,3400,135,1,Y
+Male,Yes,Graduate,Yes,9500,300,1,Y
+Male,No,Graduate,No,2300,140,0,N
+Female,Yes,Graduate,Yes,3700,145,1,Y
+Male,Yes,Graduate,No,6900,180,1,Y
+Male,No,Not Graduate,No,1400,100,0,N
+Female,Yes,Graduate,No,3000,120,1,Y
+Male,Yes,Graduate,Yes,8800,250,1,Y
+Male,No,Graduate,No,2500,150,0,N
+Female,Yes,Graduate,Yes,4200,140,1,Y
+Male,Yes,Graduate,No,7700,210,1,Y
+Male,No,Not Graduate,Yes,1600,110,0,N
+Female,Yes,Graduate,No,3100,130,1,Y
+Male,Yes,Graduate,Yes,9000,270,1,Y
+Male,No,Graduate,No,2200,140,0,N
+Female,Yes,Graduate,Yes,3900,135,1,Y
+Male,Yes,Graduate,No,8000,220,1,Y
+Male,No,Not Graduate,No,1500,100,0,N
+Female,Yes,Graduate,No,3300,120,1,Y
+Male,Yes,Graduate,Yes,8600,240,1,Y
+Male,No,Graduate,No,2400,130,0,N
+Female,Yes,Graduate,Yes,4100,140,1,Y
+Male,Yes,Graduate,No,7800,200,1,Y
+Male,No,Not Graduate,Yes,1700,110,0,N
+Female,Yes,Graduate,No,3500,130,1,Y
+Male,Yes,Graduate,Yes,9100,260,1,Y
+Male,No,Graduate,No,2300,140,0,N
+Female,Yes,Graduate,Yes,3700,135,1,Y
+Male,Yes,Graduate,No,7200,190,1,Y
+Male,No,Not Graduate,No,1600,100,0,N
+Female,Yes,Graduate,No,3000,120,1,Y
+Male,Yes,Graduate,Yes,8800,250,1,Y
+Male,No,Graduate,No,2500,150,0,N
+Female,Yes,Graduate,Yes,4200,140,1,Y
+Male,Yes,Graduate,No,7700,210,1,Y
+Male,No,Not Graduate,Yes,1800,110,0,N
+Female,Yes,Graduate,No,3100,130,1,Y
+Male,Yes,Graduate,Yes,9000,270,1,Y
+Male,No,Graduate,No,2200,140,0,N
+Female,Yes,Graduate,Yes,3900,135,1,Y
+Male,Yes,Graduate,No,8000,220,1,Y
+Male,No,Not Graduate,No,1500,100,0,N
+Female,Yes,Graduate,No,3300,120,1,Y
+Male,Yes,Graduate,Yes,8600,240,1,Y
+Male,No,Graduate,No,2400,130,0,N
+Female,Yes,Graduate,Yes,4100,140,1,Y
